@@ -1,3 +1,5 @@
 *.pyc
 /.idea
 found.txt
+config.bat
+node_modules
